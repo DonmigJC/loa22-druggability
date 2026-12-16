@@ -66,6 +66,19 @@ pharmacophoric residues and the ten CDD-annotated peptidoglycan-binding
 positions, identifying P_4 as the functional site (8/10 annotated residues) and
 P_0 as containing none.
 
+`apo_ensemble_fpocket.sh` and `parse_apo_fpocket.py` repeat the pocket
+measurement across the ligand-free ensemble rather than on one static model.
+Protein-only coordinates are written from each of the three ligand-free
+replicates at 1 ns intervals across 100 ns, giving 303 frames, and fpocket
+4.2.4 is run on each. A pocket counts as the functional-site pocket when its
+lining residues include Asp121 or Arg142, or when its alpha-sphere centers fall
+within 4.5 A of either side chain. The per-frame output is
+`data/cavity/apo_ensemble_fpocket_frames.csv`, which the manuscript's data
+availability statement names, and the pooled and per-replicate statistics are
+in the summary beside it. The result qualifies the static measurement: a pocket
+is present at the functional site in 98.7 percent of frames at a mean volume of
+652 A3, against 145.69 A3 on the static model.
+
 ### 03_generative_design - Methods 4.4, Generative design, scoring and filtering
 
 `loa22_config.toml` and `vina_scorer.py` specify the initial campaign.
@@ -210,6 +223,15 @@ for that method. An initial calculation using generalized-Born-optimized radii
 (mbondi2) returned a non-physical positive binding free energy and was
 discarded. That superseded input file is included as
 `mmpbsa_gbradii_superseded.in`.
+
+`run_mmpbsa_B1_B3_reps.sh` and `run_mmpbsa_B3_rep3_solo.sh` complete the
+alternative-configuration end-state set to three replicates per compound.
+`mmpbsa_altconfig_replicated_summary.txt` holds all nine results.
+`b1_interpenetration_localized.txt` records why LOA22-B1 is excluded: its
+positive total is not steric, since the closest protein-ligand heavy-atom
+contact is 2.23 A and none falls below 2.0 A, but comes from a complex term
+about 496 kcal/mol less negative than the receptor alone, which no bound
+complex can be.
 
 ### 10_validation_controls - Methods 4.5, Dual-site screening, lead selection and controls
 

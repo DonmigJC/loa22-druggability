@@ -1,0 +1,48 @@
+=== LOA22 APO-ENSEMBLE POCKET ANALYSIS (fpocket 4.2.4) ===
+Total apo ensemble frames: 303 (3 replicates x 101 frames, 0-100 ns, 1 ns spacing)
+
+--- Static Reference Structures ---
+  static_loa22_clean: func_detected=0, func_drug=0.000, func_vol=0.0 A3, contact=none | OmpA_best: pid=1, drug=0.409, vol=328.5 A3
+  static_AF_v6: func_detected=0, func_drug=0.000, func_vol=0.0 A3, contact=none | OmpA_best: pid=1, drug=0.409, vol=328.5 A3
+
+--- Per-Replicate & Pooled Functional Site (Asp121 / Arg142) ---
+[rep1] N=101 frames:
+  Functional-site pocket detected (Asp121/Arg142): 101/101 (100.0%)
+  Frames with functional-site Drug Score >= 0.50 (druggable): 49/101 (48.5%)
+  Frames with functional-site Drug Score >= 0.20: 73/101 (72.3%)
+  Func Drug Score (all frames, undetected=0): mean=0.472 +/- 0.324, median=0.490 [IQR 0.160-0.776], max=0.987
+  Func Drug Score (detected frames only)    : mean=0.472 +/- 0.324, median=0.490 [IQR 0.160-0.776], max=0.987
+  Func Volume A3  (all frames, undetected=0): mean=842.765 +/- 379.711, median=828.106 [IQR 514.139-1108.779], max=1935.790
+  Func Volume A3  (detected frames only)    : mean=842.765 +/- 379.711, median=828.106 [IQR 514.139-1108.779], max=1935.790
+  OmpA-domain best pocket Drug Score        : mean=0.563 +/- 0.258, median=0.556 [IQR 0.358-0.802], max=0.987
+  OmpA-domain best pocket Volume A3         : mean=816.397 +/- 368.489, median=825.478 [IQR 515.478-1064.081], max=1935.790
+[rep2] N=101 frames:
+  Functional-site pocket detected (Asp121/Arg142): 100/101 (99.0%)
+  Frames with functional-site Drug Score >= 0.50 (druggable): 34/101 (33.7%)
+  Frames with functional-site Drug Score >= 0.20: 70/101 (69.3%)
+  Func Drug Score (all frames, undetected=0): mean=0.373 +/- 0.280, median=0.331 [IQR 0.080-0.619], max=0.988
+  Func Drug Score (detected frames only)    : mean=0.377 +/- 0.279, median=0.340 [IQR 0.090-0.620], max=0.988
+  Func Volume A3  (all frames, undetected=0): mean=604.413 +/- 239.740, median=572.052 [IQR 483.578-744.024], max=1618.688
+  Func Volume A3  (detected frames only)    : mean=610.457 +/- 233.085, median=574.521 [IQR 484.639-746.891], max=1618.688
+  OmpA-domain best pocket Drug Score        : mean=0.452 +/- 0.234, median=0.420 [IQR 0.278-0.645], max=0.988
+  OmpA-domain best pocket Volume A3         : mean=602.514 +/- 246.885, median=565.545 [IQR 426.168-768.830], max=1618.688
+[rep3] N=101 frames:
+  Functional-site pocket detected (Asp121/Arg142): 98/101 (97.0%)
+  Frames with functional-site Drug Score >= 0.50 (druggable): 6/101 (5.9%)
+  Frames with functional-site Drug Score >= 0.20: 14/101 (13.9%)
+  Func Drug Score (all frames, undetected=0): mean=0.091 +/- 0.161, median=0.012 [IQR 0.003-0.121], max=0.750
+  Func Drug Score (detected frames only)    : mean=0.094 +/- 0.163, median=0.013 [IQR 0.003-0.124], max=0.750
+  Func Volume A3  (all frames, undetected=0): mean=509.773 +/- 276.322, median=471.783 [IQR 292.776-686.675], max=1591.219
+  Func Volume A3  (detected frames only)    : mean=525.379 +/- 265.390, median=480.475 [IQR 308.311-695.395], max=1591.219
+  OmpA-domain best pocket Drug Score        : mean=0.391 +/- 0.230, median=0.340 [IQR 0.206-0.565], max=0.963
+  OmpA-domain best pocket Volume A3         : mean=651.191 +/- 407.985, median=512.398 [IQR 385.428-769.880], max=2012.899
+[POOLED_ALL] N=303 frames:
+  Functional-site pocket detected (Asp121/Arg142): 299/303 (98.7%)
+  Frames with functional-site Drug Score >= 0.50 (druggable): 89/303 (29.4%)
+  Frames with functional-site Drug Score >= 0.20: 157/303 (51.8%)
+  Func Drug Score (all frames, undetected=0): mean=0.312 +/- 0.309, median=0.208 [IQR 0.015-0.549], max=0.988
+  Func Drug Score (detected frames only)    : mean=0.316 +/- 0.309, median=0.219 [IQR 0.019-0.551], max=0.988
+  Func Volume A3  (all frames, undetected=0): mean=652.317 +/- 334.289, median=601.748 [IQR 433.421-827.483], max=1935.790
+  Func Volume A3  (detected frames only)    : mean=661.044 +/- 327.813, median=604.741 [IQR 441.147-828.106], max=1935.790
+  OmpA-domain best pocket Drug Score        : mean=0.468 +/- 0.251, median=0.452 [IQR 0.272-0.656], max=0.988
+  OmpA-domain best pocket Volume A3         : mean=690.034 +/- 358.703, median=578.126 [IQR 443.141-858.398], max=2012.899

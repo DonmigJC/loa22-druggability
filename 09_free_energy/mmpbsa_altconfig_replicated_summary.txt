@@ -1,0 +1,68 @@
+LOA22 alternative-configuration MM-PBSA, all nine replicates
+Regenerated 2026-12-16T17:15:44+08:00 from the FINAL_RESULTS.dat files in place.
+Three independently equilibrated replicates per compound, seeds 42, 1337
+and 24601, 101 frames spanning 25 to 50 ns of each 100 ns trajectory.
+
+--- LOA22-B1 / rep1_arg142pose ---
+  source: /home/donmigcage/Research/05_MD_v2/LOA22-B1/rep1_arg142pose/mmpbsa/FINAL_RESULTS.dat
+  written: 2026-08-15 01:27:19
+  GB  dTOTAL     509.89   SD    10.49   SEM     1.04
+  PB  dTOTAL     508.62   SD    10.35   SEM     1.03
+
+--- LOA22-B1 / rep2_arg142pose ---
+  source: /home/donmigcage/Research/05_MD_v2/LOA22-B1/rep2_arg142pose/mmpbsa/FINAL_RESULTS.dat
+  written: 2026-12-15 16:30:48
+  GB  dTOTAL     515.46   SD     6.13   SEM     0.61
+  PB  dTOTAL     523.92   SD     6.10   SEM     0.61
+
+--- LOA22-B1 / rep3_arg142pose ---
+  source: /home/donmigcage/Research/05_MD_v2/LOA22-B1/rep3_arg142pose/mmpbsa/FINAL_RESULTS.dat
+  written: 2026-12-15 16:47:08
+  GB  dTOTAL     492.99   SD     5.88   SEM     0.58
+  PB  dTOTAL     491.46   SD     5.68   SEM     0.56
+
+--- LOA22-B2 / rep1_arg142pose ---
+  source: /home/donmigcage/Research/05_MD_v2/LOA22-B2/rep1_arg142pose/mmpbsa/FINAL_RESULTS.dat
+  written: 2026-08-14 14:17:44
+  GB  dTOTAL     -27.71   SD     1.61   SEM     0.16
+  PB  dTOTAL     -19.33   SD     1.24   SEM     0.12
+
+--- LOA22-B2 / rep2_arg142pose ---
+  source: /home/donmigcage/Research/05_MD_v2/LOA22-B2/rep2_arg142pose/mmpbsa/FINAL_RESULTS.dat
+  written: 2026-08-14 21:23:06
+  GB  dTOTAL     -32.41   SD     2.00   SEM     0.20
+  PB  dTOTAL     -16.81   SD     1.93   SEM     0.19
+
+--- LOA22-B2 / rep3_arg142pose ---
+  source: /home/donmigcage/Research/05_MD_v2/LOA22-B2/rep3_arg142pose/mmpbsa/FINAL_RESULTS.dat
+  written: 2026-08-14 23:57:50
+  GB  dTOTAL     -22.77   SD     2.79   SEM     0.28
+  PB  dTOTAL     -17.06   SD     2.86   SEM     0.28
+
+--- LOA22-B3 / rep1_arg142pose ---
+  source: /home/donmigcage/Research/05_MD_v2/LOA22-B3/rep1_arg142pose/mmpbsa/FINAL_RESULTS.dat
+  written: 2026-08-15 02:57:25
+  GB  dTOTAL     -25.34   SD     1.95   SEM     0.19
+  PB  dTOTAL      -6.45   SD     1.72   SEM     0.17
+
+--- LOA22-B3 / rep2_arg142pose ---
+  source: /home/donmigcage/Research/05_MD_v2/LOA22-B3/rep2_arg142pose/mmpbsa/FINAL_RESULTS.dat
+  written: 2026-12-15 16:42:15
+  GB  dTOTAL     -22.52   SD     1.45   SEM     0.14
+  PB  dTOTAL     -15.78   SD     1.41   SEM     0.14
+
+--- LOA22-B3 / rep3_arg142pose ---
+  source: /home/donmigcage/Research/05_MD_v2/LOA22-B3/rep3_arg142pose/mmpbsa/FINAL_RESULTS.dat
+  written: 2026-12-16 01:22:59
+  GB  dTOTAL     -30.45   SD     1.39   SEM     0.14
+  PB  dTOTAL     -22.70   SD     1.37   SEM     0.14
+
+=== Across-replicate means, sample SD at n = 3 ===
+  LOA22-B1   GB  n=3  mean   506.11  SD  11.70   values 509.89 515.46 492.99 
+  LOA22-B1   PB  n=3  mean   508.00  SD  16.24   values 508.62 523.92 491.46 
+  LOA22-B2   GB  n=3  mean   -27.63  SD   4.82   values -27.71 -32.41 -22.77 
+  LOA22-B2   PB  n=3  mean   -17.73  SD   1.39   values -19.33 -16.81 -17.06 
+  LOA22-B3   GB  n=3  mean   -26.10  SD   4.02   values -25.34 -22.52 -30.45 
+  LOA22-B3   PB  n=3  mean   -14.98  SD   8.15   values -6.45 -15.78 -22.70 
+
+The manuscript reports these as mean +/- sample SD across replicates.

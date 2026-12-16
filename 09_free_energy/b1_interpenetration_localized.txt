@@ -1,0 +1,36 @@
+LOA22-B1 interpenetration, localized
+Generated 2026-12-16T17:20:09+08:00. Read-only measurement of the MM-PBSA input frames.
+
+=== LOA22-B1 / rep1_arg142pose ===
+  frame measured : _GMXMMPBSA_COM.pdb
+  heavy atoms    : protein 1472, ligand 23
+  closest pair   : THR N117  to ligand C2   2.281 A
+  pairs under 1.0 A: 0
+  pairs under 1.5 A: 0
+  pairs under 2.0 A: 0
+  pairs under 2.5 A: 14
+  pairs under 3.0 A: 32
+  no protein heavy atom within 2.0 A of the ligand
+
+=== LOA22-B1 / rep2_arg142pose ===
+  frame measured : _GMXMMPBSA_COM.pdb
+  heavy atoms    : protein 1472, ligand 23
+  closest pair   : THR N117  to ligand C7   2.260 A
+  pairs under 1.0 A: 0
+  pairs under 1.5 A: 0
+  pairs under 2.0 A: 0
+  pairs under 2.5 A: 15
+  pairs under 3.0 A: 32
+  no protein heavy atom within 2.0 A of the ligand
+
+=== LOA22-B1 / rep3_arg142pose ===
+  frame measured : _GMXMMPBSA_COM.pdb
+  heavy atoms    : protein 1472, ligand 23
+  closest pair   : THR N117  to ligand C4   2.234 A
+  pairs under 1.0 A: 0
+  pairs under 1.5 A: 0
+  pairs under 2.0 A: 0
+  pairs under 2.5 A: 14
+  pairs under 3.0 A: 37
+  no protein heavy atom within 2.0 A of the ligand
+
