@@ -1,3 +1,12 @@
+SUPERSEDED. The interpenetration hypothesis recorded below is refuted by
+b1_decomposition_localized.txt in this directory. There is no overlap: the
+closest protein-ligand heavy-atom contact is 2.23 to 2.28 A against 2.79 to
+2.82 A for LOA22-B2, and no pair falls below 2.0 A. The excess localizes to
+Ile116 and Thr117, whose internal energies are distorted identically in the
+complex and in the receptor alone, so the defect is in the receptor geometry
+of that build and not an interaction with the ligand.
+------------------------------------------------------------------------
+
 LOA22-B1 interpenetration, localized
 Generated 2026-12-16T17:20:09+08:00. Read-only measurement of the MM-PBSA input frames.
 

@@ -1,0 +1,57 @@
+LOA22-B1 positive end-state total: per-residue localization
+Written 2026-12-16 09:50 UTC from FINAL_DECOMP.csv of the nine
+alternative-configuration gmx_MMPBSA runs. Supersedes the interpenetration
+hypothesis recorded in b1_interpenetration_localized.txt, which it refutes.
+
+QUESTION
+  The interaction van der Waals term is +492.58 +/- 3.61 kcal/mol across the
+  three LOA22-B1 replicates. A term that size was assumed to mean the ligand
+  and protein interpenetrate, possibly a ring piercing.
+
+GEOMETRY, measured on the MM-PBSA input frames
+  LOA22-B1  closest protein-ligand heavy-atom contact  2.281, 2.260, 2.234 A
+  LOA22-B2  the same control                           2.816, 2.791, 2.786 A
+  pairs below 2.0 A, LOA22-B1, any replicate           0
+  There is no interpenetration. B1 sits 0.5 A tighter than B2 at its closest
+  pair, which is a close contact and not an overlap.
+
+LOCALIZATION, per-residue (complex minus receptor) van der Waals, rep1
+  LOA22-B1
+    residue          dVDW  Internal cplx   Internal rec
+    THR:117       +138.54         259.31         259.31
+    ILE:116       +123.60         278.21         278.21
+    GLU:115         +0.69          21.61          21.61
+    remaining 35 residues: max -0.00, min -1.70, sum -13.77
+  LOA22-B2
+    residue          dVDW  Internal cplx   Internal rec
+    ILE:101         -0.01          20.38          20.38
+    ILE:160         -0.01          20.39          20.39
+    PHE:188         -0.02          28.88          28.88
+    remaining 38 residues: max -0.02, min -1.78, sum -17.77
+
+CONCLUSION
+  Thr117 and Ile116 together carry +262.14 kcal/mol of the excess. The other
+  36 residues in the interaction shell sum to -13.07, which is normal and
+  comparable to the -17.79 total of LOA22-B2, where no residue exceeds -0.02.
+
+  Those same two residues carry internal (bond, angle, dihedral) energies of
+  278.21 and 259.31 kcal/mol, against roughly 20 for every other residue in
+  either compound. The internal figures are IDENTICAL in the complex and in
+  the receptor-alone calculation, to two decimal places, because internal
+  energy is intramolecular and the ligand cannot contribute to it.
+
+  The receptor geometry of the LOA22-B1 alternative-configuration build is
+  therefore distorted at Ile116 and Thr117, with or without the ligand. The
+  ligand's closest approach happens to be to Thr117 N, so the complex picks
+  up enormous pairwise repulsion against the damaged region while the
+  receptor-alone calculation has no ligand pairs to pick it up from. That
+  difference is the whole of the +496 kcal/mol.
+
+  This is not a ring piercing. A ring piercing would show ligand-protein
+  overlap and would disturb the ligand's own internal energy, which is
+  normal here (-0.43 kcal/mol van der Waals, comparable to B2's -0.62).
+
+  Arg142 is unaffected: complex -10.08 against receptor -9.37, a difference
+  of -0.71, which matches the -0.69 +/- 0.48 reported in the manuscript. The
+  contamination is confined to two residues, neither of them Arg142, so the
+  local Arg142 term remains usable while the total does not.

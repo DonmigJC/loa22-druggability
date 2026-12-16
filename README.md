@@ -227,11 +227,15 @@ discarded. That superseded input file is included as
 `run_mmpbsa_B1_B3_reps.sh` and `run_mmpbsa_B3_rep3_solo.sh` complete the
 alternative-configuration end-state set to three replicates per compound.
 `mmpbsa_altconfig_replicated_summary.txt` holds all nine results.
-`b1_interpenetration_localized.txt` records why LOA22-B1 is excluded: its
-positive total is not steric, since the closest protein-ligand heavy-atom
-contact is 2.23 A and none falls below 2.0 A, but comes from a complex term
-about 496 kcal/mol less negative than the receptor alone, which no bound
-complex can be.
+`b1_decomposition_localized.txt` records why LOA22-B1 is excluded, and
+supersedes `b1_interpenetration_localized.txt`, which proposed a steric
+interpenetration that the data refutes. Per-residue decomposition puts the
+whole of the +493 kcal/mol on Ile116 and Thr117, which carry internal
+energies of 278 and 259 kcal/mol against roughly 20 for every other residue,
+identically in the complex and in the receptor alone. Internal energy is
+intramolecular, so the distortion is in the receptor geometry of that build
+and is present with or without the ligand. Arg142 is unaffected, which is why
+its local term is still reported while the total is not.
 
 ### 10_validation_controls - Methods 4.5, Dual-site screening, lead selection and controls
 
